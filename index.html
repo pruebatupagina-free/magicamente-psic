@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mágicamente — Psicología Infantil, Terapia de Lenguaje y Apoyo Escolar | San Pedro Garza García</title>
+  <meta name="description" content="Mágicamente: centro especializado en psicología infantil, terapia de lenguaje y apoyo escolar en San Pedro Garza García. Agenda tu cita hoy." />
+  <meta property="og:title" content="Mágicamente — Psicología Infantil y Terapia de Lenguaje" />
+  <meta property="og:description" content="Ayudamos a los niños a crecer seguros, comunicarse mejor y brillar en la escuela. San Pedro Garza García, N.L." />
+  <meta property="og:image" content="assets/images/hero.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Mágicamente",
+    "description": "Centro especializado en psicología infantil, terapia de lenguaje y apoyo escolar en San Pedro Garza García.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "General Bernardo Reyes 415, Vista Montaña 1er Sector",
+      "addressLocality": "San Pedro Garza García",
+      "addressRegion": "Nuevo León",
+      "postalCode": "66216",
+      "addressCountry": "MX"
+    },
+    "telephone": "+528119865899",
+    "sameAs": [
+      "https://www.facebook.com/magicamente.psic",
+      "https://www.instagram.com/magicamente.psic"
+    ],
+    "openingHours": "Mo-Fr 13:00-19:00"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Comic+Neue:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PLACEHOLDER"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PLACEHOLDER');
+  </script>
+
+  <!-- Calendly -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <img src="assets/images/logo.png" alt="Mágicamente" />
+        <span>Mágicamente</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#" class="btn-nav-cta" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+        Agendar Cita
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay + panel -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-close" id="mobile-close" aria-label="Cerrar menú">✕</button>
+    <ul>
+      <li><a href="#inicio" class="mobile-link">Inicio</a></li>
+      <li><a href="#servicios" class="mobile-link">Servicios</a></li>
+      <li><a href="#nosotros" class="mobile-link">Nosotros</a></li>
+      <li><a href="#testimonios" class="mobile-link">Testimonios</a></li>
+      <li><a href="#contacto" class="mobile-link">Contacto</a></li>
+      <li>
+        <a href="#" class="btn-mobile-cta mobile-link" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+          📅 Agendar Cita
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-container">
+      <div class="hero-text" data-aos="fade-right">
+        <div class="hero-badge">🧠 Centro Infantil Especializado</div>
+        <h1>Ayudamos a tu hijo a <span class="highlight">crecer, comunicarse y brillar</span></h1>
+        <p class="hero-sub">En Mágicamente acompañamos a los niños con psicología infantil, terapia de lenguaje y apoyo escolar en un ambiente cálido, seguro y divertido.</p>
+        <div class="hero-ctas">
+          <a href="#" class="btn-primary" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+            📅 Agendar Cita Gratis
+          </a>
+          <a href="https://wa.me/528119865899?text=Hola%2C%20me%20gustaría%20agendar%20una%20cita%20en%20Mágicamente" target="_blank" class="btn-secondary">
+            💬 Escribir por WhatsApp
+          </a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">🩷 Ambiente seguro</span>
+          <span class="badge">🙋 Atención personalizada</span>
+          <span class="badge">🗣️ Especialistas en niños</span>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left">
+        <div class="hero-img-wrapper">
+          <img src="assets/images/hero.png" alt="Consultorio Mágicamente — ambiente cálido para niños" loading="eager" width="600" height="450" />
+        </div>
+        <div class="hero-float float-1">🧸 Jugamos aprendiendo</div>
+        <div class="hero-float float-2">⭐ Niños felices</div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestros Servicios</span>
+        <h2>¿En qué podemos <span class="highlight">ayudar a tu hijo?</span></h2>
+        <p>Cada niño es único. Nuestros programas están diseñados para acompañarlos en su desarrollo con amor y profesionalismo.</p>
+      </div>
+      <div class="servicios-grid">
+
+        <div class="servicio-card" data-aos="fade-up">
+          <div class="servicio-img">
+            <img src="assets/images/psicologia-infantil.png" alt="Psicología Infantil" loading="lazy" width="400" height="300" />
+          </div>
+          <div class="servicio-icon">🧠</div>
+          <h3>Psicología Infantil</h3>
+          <p>Acompañamos emocionalmente a los niños para que puedan manejar sus emociones, superar miedos y desarrollar su autoestima de forma saludable.</p>
+          <a href="#" class="btn-servicio" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+            Agendar Consulta →
+          </a>
+        </div>
+
+        <div class="servicio-card featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="servicio-img">
+            <img src="assets/images/terapia-lenguaje.png" alt="Terapia de Lenguaje" loading="lazy" width="400" height="300" />
+          </div>
+          <div class="servicio-icon">🗣️</div>
+          <h3>Terapia de Lenguaje</h3>
+          <p>Trabajamos la comunicación, articulación y comprensión del lenguaje para que tu hijo pueda expresarse con confianza y claridad.</p>
+          <a href="#" class="btn-servicio" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+            Agendar Consulta →
+          </a>
+        </div>
+
+        <div class="servicio-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="servicio-img">
+            <img src="assets/images/apoyo-escolar.png" alt="Apoyo Escolar" loading="lazy" width="400" height="300" />
+          </div>
+          <div class="servicio-icon">📚</div>
+          <h3>Apoyo Escolar</h3>
+          <p>Detectamos y atendemos dificultades de atención, lectura y escritura para que los niños alcancen su máximo potencial académico.</p>
+          <a href="#" class="btn-servicio" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+            Agendar Consulta →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="nosotros" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-img" data-aos="fade-right">
+          <div class="nosotros-img-wrapper">
+            <img src="assets/images/terapia-lenguaje.png" alt="Sesión de terapia Mágicamente" loading="lazy" width="500" height="375" />
+          </div>
+          <div class="nosotros-stat stat-1">
+            <span class="stat-emoji">🩷</span>
+            <span>Atención con amor</span>
+          </div>
+          <div class="nosotros-stat stat-2">
+            <span class="stat-emoji">🧒</span>
+            <span>100% enfoque infantil</span>
+          </div>
+        </div>
+        <div class="nosotros-text" data-aos="fade-left">
+          <span class="section-tag">¿Por qué Mágicamente?</span>
+          <h2>Un espacio donde los niños <span class="highlight">se sienten seguros</span></h2>
+          <p>Sabemos que llevar a tu hijo a terapia es una decisión importante. En Mágicamente trabajamos para que tanto los niños como los papás se sientan escuchados, acompañados y con esperanza.</p>
+          <ul class="nosotros-lista">
+            <li><span class="check">✔</span> Atención 100% personalizada y especializada en niños</li>
+            <li><span class="check">✔</span> Ambiente cálido, colorido y libre de estrés</li>
+            <li><span class="check">✔</span> Trabajo colaborativo con los padres de familia</li>
+            <li><span class="check">✔</span> Sesiones dinámicas adaptadas a la edad de cada niño</li>
+            <li><span class="check">✔</span> Ubicados en San Pedro Garza García, N.L.</li>
+          </ul>
+          <a href="#" class="btn-primary" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+            📅 Agendar Primera Cita
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIOS ===== -->
+  <section class="testimonios" id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Lo que dicen los papás</span>
+        <h2>Familias que <span class="highlight">confían en Mágicamente</span></h2>
+      </div>
+      <div class="testimonios-grid">
+
+        <div class="testimonio-card" data-aos="fade-up">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Mi hijo llegó sin querer hablar en clase y ahora levanta la mano para participar. La terapia de lenguaje cambió su vida y la nuestra. ¡Eternamente agradecida!"</p>
+          <div class="testimonio-autor">
+            <div class="autor-avatar">M</div>
+            <div>
+              <strong>Mariana R.</strong>
+              <span>Mamá de Mateo, 6 años</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonio-card featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"El equipo de Mágicamente nos ayudó a entender a nuestra hija mucho mejor. Las sesiones son muy dinámicas, ella las espera con emoción cada semana."</p>
+          <div class="testimonio-autor">
+            <div class="autor-avatar">C</div>
+            <div>
+              <strong>Carlos y Sofía T.</strong>
+              <span>Papás de Valeria, 8 años</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonio-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Después de 3 meses de apoyo escolar, mi hijo mejoró en lectura y ya no llora antes de ir a la escuela. Lo recomiendo con los ojos cerrados."</p>
+          <div class="testimonio-autor">
+            <div class="autor-avatar">L</div>
+            <div>
+              <strong>Laura M.</strong>
+              <span>Mamá de Diego, 9 años</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA FINAL ===== -->
+  <section class="cta-final">
+    <div class="container">
+      <div class="cta-card" data-aos="fade-up">
+        <h2>¿Listo para dar el primer paso?</h2>
+        <p>Agenda una cita de valoración y descubre cómo podemos ayudar a tu hijo a alcanzar su mejor versión.</p>
+        <div class="cta-btns">
+          <a href="#" class="btn-primary" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+            📅 Agendar Cita Gratis
+          </a>
+          <a href="https://wa.me/528119865899?text=Hola%2C%20me%20gustaría%20más%20información%20sobre%20Mágicamente" target="_blank" class="btn-white">
+            💬 WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contacto</span>
+        <h2>Visítanos o <span class="highlight">escríbenos</span></h2>
+      </div>
+      <div class="contacto-grid">
+        <div class="contacto-info">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              <p>General Bernardo Reyes 415, Vista Montaña 1er Sector, San Pedro Garza García, N.L.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Teléfono</strong>
+              <p><a href="tel:+528119865899">81 1986 5899</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <strong>Horario</strong>
+              <p>Lunes a Viernes: 1:00 PM – 7:00 PM</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">💬</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <p><a href="https://wa.me/528119865899?text=Hola%2C%20me%20gustaría%20agendar%20una%20cita%20en%20Mágicamente" target="_blank">81 1986 5899</a></p>
+            </div>
+          </div>
+          <div class="contacto-socials">
+            <a href="https://www.facebook.com/magicamente.psic" target="_blank" class="social-btn">📘 Facebook</a>
+            <a href="https://www.instagram.com/magicamente.psic" target="_blank" class="social-btn">📸 Instagram</a>
+          </div>
+          <a href="#" class="btn-primary" style="margin-top:1rem;text-align:center;justify-content:center;" onclick="Calendly.initPopupWidget({url:'https://calendly.com/edwardgemini18/cita-magicamente'});return false;">
+            📅 Agendar Cita
+          </a>
+        </div>
+        <div class="contacto-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Mágicamente+General+Bernardo+Reyes+415+San+Pedro+Garza+Garcia+Nuevo+Leon&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%"
+            style="border:0;"
+            allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación Mágicamente">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo.png" alt="Mágicamente" />
+          <p>Centro especializado en psicología infantil, terapia de lenguaje y apoyo escolar en San Pedro Garza García, Nuevo León.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Psicología Infantil</a></li>
+            <li><a href="#servicios">Terapia de Lenguaje</a></li>
+            <li><a href="#servicios">Apoyo Escolar</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-contacto">
+          <h4>Contacto</h4>
+          <p>📍 Gral. Bernardo Reyes 415, Vista Montaña, San Pedro Garza García</p>
+          <p>📞 <a href="tel:+528119865899">81 1986 5899</a></p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/magicamente.psic" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/magicamente.psic" target="_blank">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Mágicamente. Todos los derechos reservados. San Pedro Garza García, N.L.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOTANTE ===== -->
+  <a href="https://wa.me/528119865899?text=Hola%2C%20me%20gustaría%20agendar%20una%20cita%20en%20Mágicamente" target="_blank" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="30" height="30">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
